@@ -1,0 +1,10 @@
+{
+  "name": "unlimitedbd-remotion-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Original Remotion composition template; install compatible separately licensed runtime.",
+  "peerDependencies": {
+    "react": ">=18",
+    "remotion": ">=4 <6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "cards": [
+    {
+      "title": "UnlimitedBD demonstration",
+      "frames": 60,
+      "color": "#14304F"
+    },
+    {
+      "title": "Production workflow",
+      "frames": 90,
+      "color": "#28486B"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# UnlimitedBD Remotion Studio
+
+> Generate a validated title-card animation composition with scene timing and deterministic JSON props for a separately installed Remotion React runtime.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Frame rate, dimensions and ordered title-card duration, text and colors.
+
+Outputs: Timeline props and a generated composition using an included React/Remotion source template.
+
+Limits: Remotion runtime and licensing are separate. No claim of successful render without installing compatible Remotion packages. No remote assets or arbitrary code from inputs.

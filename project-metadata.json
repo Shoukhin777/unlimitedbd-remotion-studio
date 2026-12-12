@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-remotion-studio",
+  "title": "UnlimitedBD Remotion Studio",
+  "summary": "Generate a validated title-card animation composition with scene timing and deterministic JSON props for a separately installed Remotion React runtime.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Frame rate, dimensions and ordered title-card duration, text and colors.",
+    "outputs": "Timeline props and a generated composition using an included React/Remotion source template.",
+    "limitations": "Remotion runtime and licensing are separate. No claim of successful render without installing compatible Remotion packages. No remote assets or arbitrary code from inputs."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "package.json",
+    "src/index.js"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "remotion",
+    "react",
+    "motion-graphics",
+    "video",
+    "animation",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Remotion",
+    "#React",
+    "#MotionGraphics",
+    "#Video",
+    "#Animation",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Generate a validated title-card animation composition with scene timing and deterministic JSON props for a separately installed Remotion React runtime. Inputs: Frame rate, dimensions and ordered title-card duration, text and colors. Outputs: Timeline props and a generated composition using an included React/Remotion source template. Limits: Remotion runtime and licensing are separate. No claim of successful render without installing compatible Remotion packages. No remote assets or arbitrary code from inputs.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
